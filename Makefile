@@ -68,6 +68,9 @@ lint-fix:
 vet:
 	$(GOCMD) vet ./...
 
+## quality: Vet and test without rewriting files
+quality: vet test
+
 ## check: Run all checks (fmt, vet, lint, test)
 check: fmt vet lint test
 

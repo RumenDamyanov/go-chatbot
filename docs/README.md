@@ -11,15 +11,15 @@ This directory contains detailed documentation and summaries for the go-chatbot 
 
 ## Additional Documentation
 
-For comprehensive documentation including installation guides, examples, and API reference, see the [wiki](../wiki/).
+For installation, provider defaults, and framework samples, see the [wiki](https://github.com/RumenDamyanov/go-chatbot/wiki).
 
 ## Quick Links
 
 - **[Main README](../README.md)** - Project overview and quick start
-- **[Wiki](../wiki/)** - Complete documentation with guides and examples
+- **[Wiki](https://github.com/RumenDamyanov/go-chatbot/wiki)** — Guides for providers, streaming, and frameworks
 - **[Examples](../examples/)** - Code examples and demonstrations
 - **[Contributing](../CONTRIBUTING.md)** - How to contribute to the project
 
 ---
 
-> 📚 **Note**: This documentation provides technical summaries and overviews. For step-by-step guides and tutorials, visit the [wiki](../wiki/).
+> 📚 **Note**: This documentation provides technical summaries and overviews. For step-by-step guides, visit the [wiki](https://github.com/RumenDamyanov/go-chatbot/wiki).

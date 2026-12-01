@@ -1,12 +1,12 @@
 # go-chatbot
 
-[![CI](https://github.com/rumendamyanov/go-chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/rumendamyanov/go-chatbot/actions/workflows/ci.yml)
-![CodeQL](https://github.com/rumendamyanov/go-chatbot/actions/workflows/github-code-scanning/codeql/badge.svg)
-![Dependabot](https://github.com/rumendamyanov/go-chatbot/actions/workflows/dependabot/dependabot-updates/badge.svg)
-[![codecov](https://codecov.io/gh/rumendamyanov/go-chatbot/branch/master/graph/badge.svg)](https://codecov.io/gh/rumendamyanov/go-chatbot)
-[![Go Report Card](https://goreportcard.com/badge/github.com/rumendamyanov/go-chatbot?)](https://goreportcard.com/report/github.com/rumendamyanov/go-chatbot)
+[![CI](https://github.com/RumenDamyanov/go-chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/go-chatbot/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/RumenDamyanov/go-chatbot/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/go-chatbot/actions/workflows/github-code-scanning/codeql)
+[![Dependabot](https://github.com/RumenDamyanov/go-chatbot/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/go-chatbot/actions/workflows/dependabot/dependabot-updates)
+[![codecov](https://codecov.io/gh/RumenDamyanov/go-chatbot/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/go-chatbot)
+[![Go Report Card](https://goreportcard.com/badge/go.rumenx.com/chatbot)](https://goreportcard.com/report/go.rumenx.com/chatbot)
 [![Go Reference](https://pkg.go.dev/badge/go.rumenx.com/chatbot.svg)](https://pkg.go.dev/go.rumenx.com/chatbot)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/rumendamyanov/go-chatbot/blob/master/LICENSE.md)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/RumenDamyanov/go-chatbot/blob/master/LICENSE.md)
 
 > 📖 **Documentation**: [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [Funding](FUNDING.md)
 
@@ -18,7 +18,7 @@ A modern, framework-agnostic Go package for adding customizable, AI-powered chat
 
 ### Project Inspiration
 
-This project is inspired by and related to the [php-chatbot](https://github.com/RumenDamyanov/php-chatbot) project, bringing similar AI-powered chat functionality to the Go ecosystem with enhanced enterprise features and modern architecture patterns.
+The PHP package is [php-chatbot](https://github.com/RumenDamyanov/php-chatbot) and the TypeScript package is [@rumenx/chatbot](https://github.com/RumenDamyanov/npm-chatbot). Each repository documents its own methods.
 
 ## ✨ Key Features
 
@@ -46,28 +46,26 @@ This project is inspired by and related to the [php-chatbot](https://github.com/
 
 ## 📚 Documentation & Wiki
 
-Comprehensive documentation and guides are available in our [GitHub Wiki](https://github.com/rumendamyanov/go-chatbot/wiki):
+Comprehensive documentation and guides are available in our [GitHub Wiki](https://github.com/RumenDamyanov/go-chatbot/wiki):
 
-### 🚀 Getting Started
-- **[Installation Guide](https://github.com/rumendamyanov/go-chatbot/wiki/Installation-Guide)** - Step-by-step installation for all environments
-- **[Quick Start Guide](https://github.com/rumendamyanov/go-chatbot/wiki/Quick-Start-Guide)** - Get up and running in minutes
-- **[Configuration](https://github.com/rumendamyanov/go-chatbot/wiki/Configuration)** - Complete configuration reference
+### 🚀 Getting started
+- **[Installation](https://github.com/RumenDamyanov/go-chatbot/wiki/Installation)** — The module
+- **[Quick Start](https://github.com/RumenDamyanov/go-chatbot/wiki/Quick-Start)** — `New` and `Ask`
+- **[Configuration](https://github.com/RumenDamyanov/go-chatbot/wiki/Configuration)** — Provider defaults
 
-### 🔧 Implementation Guides
-- **[Framework Integration](https://github.com/rumendamyanov/go-chatbot/wiki/Framework-Integration)** - Gin, Echo, Fiber, Chi, and vanilla net/http setup
-- **[Frontend Integration](https://github.com/rumendamyanov/go-chatbot/wiki/Frontend-Integration)** - React, Vue, Angular components and examples
-- **[AI Models](https://github.com/rumendamyanov/go-chatbot/wiki/AI-Models)** - Provider comparison and configuration
+### ✨ Features
+- **[AI Models](https://github.com/RumenDamyanov/go-chatbot/wiki/AI-Models)** — The default model for each provider
+- **[Streaming](https://github.com/RumenDamyanov/go-chatbot/wiki/Streaming)** — `AskStream`
+- **[Security](https://github.com/RumenDamyanov/go-chatbot/wiki/Security)** — Filtering and rate limits
 
-### 📖 Examples & Best Practices
-- **[Examples](https://github.com/rumendamyanov/go-chatbot/wiki/Examples)** - Real-world implementations and use cases
-- **[Best Practices](https://github.com/rumendamyanov/go-chatbot/wiki/Best-Practices)** - Production deployment and security guidelines
-- **[Security & Filtering](https://github.com/rumendamyanov/go-chatbot/wiki/Security-and-Filtering)** - Content filtering and abuse prevention
+### 🔌 Integration
+- **[Frameworks](https://github.com/RumenDamyanov/go-chatbot/wiki/Frameworks)** — Gin, Echo, Fiber, and Chi
+- **[Examples](https://github.com/RumenDamyanov/go-chatbot/wiki/Examples)** — Files in the repository
 
-### 🛠️ Development & Support
-- **[API Reference](https://pkg.go.dev/go.rumenx.com/chatbot)** - Complete API documentation
-- **[Troubleshooting](https://github.com/rumendamyanov/go-chatbot/wiki/Troubleshooting)** - Common issues and solutions
-- **[Contributing](https://github.com/rumendamyanov/go-chatbot/wiki/Contributing)** - How to contribute to the project
-- **[FAQ](https://github.com/rumendamyanov/go-chatbot/wiki/FAQ)** - Frequently asked questions
+### 🛠️ Project
+- **[API Reference](https://pkg.go.dev/go.rumenx.com/chatbot)** — Package documentation
+- **[Troubleshooting](https://github.com/RumenDamyanov/go-chatbot/wiki/Troubleshooting)** — Model names and hosts
+- **[Development](https://github.com/RumenDamyanov/go-chatbot/wiki/Development)** — `make quality`
 
 > 💡 **Tip**: The wiki contains production-ready examples, troubleshooting guides, and comprehensive API documentation that goes beyond this README.
 
@@ -466,8 +464,11 @@ XAI_API_KEY=...
 ## Testing
 
 ```bash
+make quality
 go test ./...
 ```
+
+`make quality` runs `go vet` and `go test`. Guides live in the [wiki](https://github.com/RumenDamyanov/go-chatbot/wiki).
 
 ## Running Tests with Coverage
 
@@ -777,7 +778,7 @@ Purpose:
 
 ## Questions & Support
 
-For questions, issues, or feature requests, please use the [GitHub Issues](https://github.com/rumendamyanov/go-chatbot/issues) page.
+For questions, issues, or feature requests, please use the [GitHub Issues](https://github.com/RumenDamyanov/go-chatbot/issues) page.
 
 For security vulnerabilities, please see our [Security Policy](SECURITY.md).
 
