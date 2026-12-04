@@ -18,7 +18,9 @@ A modern, framework-agnostic Go package for adding customizable, AI-powered chat
 
 ### Project Inspiration
 
-The PHP package is [php-chatbot](https://github.com/RumenDamyanov/php-chatbot) and the TypeScript package is [@rumenx/chatbot](https://github.com/RumenDamyanov/npm-chatbot). Each repository documents its own methods.
+The PHP package is [php-chatbot](https://github.com/RumenDamyanov/php-chatbot), the TypeScript package is [@rumenx/chatbot](https://github.com/RumenDamyanov/npm-chatbot), and the Rust crate is [rust-chatbot](https://github.com/RumenDamyanov/rust-chatbot). Each repository documents its own methods.
+
+Other Go modules: [go-feed](https://github.com/RumenDamyanov/go-feed), [go-geolocation](https://github.com/RumenDamyanov/go-geolocation), [go-sitemap](https://github.com/RumenDamyanov/go-sitemap), and [go-vcard](https://github.com/RumenDamyanov/go-vcard).
 
 ## ✨ Key Features
 
